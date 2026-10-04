@@ -47,4 +47,5 @@ on property:dev.mnt.blk.firmware=*
     wait /sys/class/power_supply/battery
 
 on property:init.svc.fastbootd=running
+    wait /sys/class/power_supply/battery
     umount /firmware
