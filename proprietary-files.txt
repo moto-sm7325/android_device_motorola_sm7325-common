@@ -896,6 +896,7 @@ vendor/lib64/vendor.qti.imsrtpservice@3.0.so;MODULE_SUFFIX=_vendor
 # Face3D
 vendor/lib64/libFace3DTA.so
 vendor/lib64/libFace3D_hlos.so
+vendor/lib64/libQ6MSFR_manager_stub.so
 vendor/lib64/libface3d_dev.so
 
 # Secure processor
