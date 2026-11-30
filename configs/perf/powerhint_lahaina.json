@@ -538,7 +538,7 @@
       "Node": "GPUMinFreq",
       "Duration": 0,
       "Value": "540000000"
-    },
+    }
   ],
   "AdpfConfig": [
     {
